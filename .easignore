@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+android/
+ios/
+*.log
+.DS_Store
+
+# .env is uploaded on purpose: it holds only public values (Supabase URL, publishable key, server address)
+# that the app needs at build time. Secret keys never go in the app .env (checked by npm run check-secrets).

@@ -1,0 +1,79 @@
+{
+  "expo": {
+    "name": "ChronoAI",
+    "slug": "chronoai",
+    "scheme": "chronoai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F8F9FC",
+    "android": {
+      "package": "com.gunateja.chronoai",
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "color": "#635BFF"
+        }
+      ],
+      [
+        "@react-native-community/datetimepicker",
+        {
+          "android": {
+            "timePicker": {
+              "background": {
+                "light": "#FFFFFF",
+                "dark": "#161B29"
+              },
+              "headerBackground": {
+                "light": "#635BFF",
+                "dark": "#635BFF"
+              },
+              "numbersBackgroundColor": {
+                "light": "#EEEDFF",
+                "dark": "#25234A"
+              },
+              "numbersSelectorColor": {
+                "light": "#635BFF",
+                "dark": "#8B7CFF"
+              },
+              "numbersTextColor": {
+                "light": "#172033",
+                "dark": "#F3F5FA"
+              },
+              "numbersInnerTextColor": {
+                "light": "#172033",
+                "dark": "#F3F5FA"
+              }
+            }
+          }
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow ChronoAI to use the microphone so you can schedule events by voice.",
+          "speechRecognitionPermission": "Allow ChronoAI to turn your speech into text.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ]
+    ],
+    "owner": "agunateja04"
+  }
+}
