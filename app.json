@@ -15,11 +15,21 @@
         "android.permission.SCHEDULE_EXACT_ALARM",
         "android.permission.USE_EXACT_ALARM",
         "android.permission.RECEIVE_BOOT_COMPLETED",
-        "android.permission.VIBRATE"
-      ]
+        "android.permission.VIBRATE",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundImage": "./assets/adaptive-background.png",
+        "backgroundColor": "#635BFF"
+      }
     },
     "ios": {
-      "supportsTablet": false
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow ChronoAI to turn your speech into text.",
+        "NSMicrophoneUsageDescription": "Allow ChronoAI to use the microphone so you can schedule events by voice."
+      }
     },
     "plugins": [
       "expo-router",
@@ -27,7 +37,8 @@
       [
         "expo-notifications",
         {
-          "color": "#635BFF"
+          "color": "#635BFF",
+          "icon": "./assets/notification-icon.png"
         }
       ],
       [
@@ -41,7 +52,7 @@
               },
               "headerBackground": {
                 "light": "#635BFF",
-                "dark": "#635BFF"
+                "dark": "#C9C4FF"
               },
               "numbersBackgroundColor": {
                 "light": "#EEEDFF",
@@ -72,8 +83,31 @@
             "com.google.android.googlequicksearchbox"
           ]
         }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 140,
+          "backgroundColor": "#F8F9FC",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0D111C"
+          }
+        }
       ]
     ],
-    "owner": "agunateja04"
+    "owner": "agunateja04",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "dcf4448f-ede7-4a83-84d5-e7d2348b90c2"
+      }
+    },
+    "icon": "./assets/icon.png"
   }
 }
